@@ -1,4 +1,2 @@
-***
-
 * Author: Andy Rash
 
