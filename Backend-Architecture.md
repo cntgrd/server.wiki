@@ -2,7 +2,7 @@
 
 - Introduction
 - Functional Requirements
-    - Offerings
+    - What does the backend offer
     - Infrastructure
         - DigitalOcean
             - different servers for production and development
