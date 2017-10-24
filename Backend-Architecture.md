@@ -8,22 +8,22 @@ A document explaining the logical and infrastructural components of the backend 
 
 # Introduction
 # Functional Requirements
-    ## What does the backend offer
-    ## Infrastructure
-        ### DigitalOcean
-            #### different servers for production and development
-        ### Testing with Travis
-            #### test driven development
-    ## Technology Stack
-        ### Docker
-        ### Web Proxy
-        ### Supervisor (maintains Vapor app)
-        ### Vapor (Swift web framework)
-        ### Fluent ORM and PostgreSQL (RDBMS)
+## What does the backend offer
+## Infrastructure
+### DigitalOcean
+#### Development and Production Servers
+### Testing with Travis
+#### test driven development
+## Technology Stack
+### Docker
+### Web Proxy
+### Supervisor (maintains Vapor app)
+### Vapor (Swift web framework)
+### Fluent ORM and PostgreSQL (RDBMS)
 # Application Programming Interface (API)
-    ## General Purpose Endpoints
-    ## User System
-        ### Authentication Infrastructure
-        ### Authorization Infrastructure
-            #### Sessions vs. Tokens
-        ### Users Necessitate a Database
+## General Purpose Endpoints
+## User System
+### Authentication Infrastructure
+### Authorization Infrastructure
+#### Sessions vs. Tokens
+### Users Necessitate a Database
