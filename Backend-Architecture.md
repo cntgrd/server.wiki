@@ -1,2 +1,23 @@
 * Author: Andy Rash
 
+- Introduction
+- Functional Requirements
+    - Offerings
+    - Infrastructure
+        - DigitalOcean
+            - different servers for production and development
+        - Docker
+        - Web Proxy
+        - Testing with Travis
+            - test driven development
+    - Technologies
+        - Vapor (Swift web framework)
+        - Fluent and PostgreSQL (RDBMS)
+        - Supervisor (maintains Vapor app)
+- Application Programming Interface (API)
+    - General Purpose Endpoints
+    - User System
+        - Authentication Infrastructure
+        - Authorization Infrastructure
+            - Sessions vs. Tokens
+        - Users Necessitate a Database
