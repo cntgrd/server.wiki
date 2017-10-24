@@ -1,3 +1,7 @@
+```
+Work in Progress
+```
+
 * Author: Andy Rash
 
 A document explaining the logical and infrastructural components of the backend service, and their relationships and dependencies. Additionally, a separate component may be dedicated to the consideration and selection of a technology stack. We have preliminarily discussed Swift using a server-oriented platform like Perfect or Vapor.
